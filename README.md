@@ -1,5 +1,6 @@
 # Welcome to Job Hunt.!
 
+---this project exclusively for CDF---
 **Job Hunt** is Job Portal web application project, built using ReactJS.
 - use `localstorage` to save information in brower.
 - use api for **Feature Job** section
